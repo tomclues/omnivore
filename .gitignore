@@ -71,3 +71,11 @@ data.json
 *.apk
 
 tsconfig.tsbuildinfo
+
+.wolf/*.json
+.wolf/**/*.log
+.wolf/memory.md
+.wolf/anatomy.md
+.wolf/hooks/_session.json
+.wolf/backups
+!.wolf/config.json
